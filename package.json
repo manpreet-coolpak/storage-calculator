@@ -1,0 +1,28 @@
+{
+  "name": "storage-calculator",
+  "version": "1.0.0",
+  "description": "Console app to calculate IN/OUT/Closing pallet totals grouped by CustomerCode from Excel worksheets",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "excel",
+    "typescript",
+    "nodejs",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
